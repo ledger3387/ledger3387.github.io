@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51羞_年轻态社交文化观察_轻社交与自我表达</title>
+<meta name="description" content="51羞是一家专注年轻态社交文化观察的内容品牌，以轻社交、自我表达与情绪共鸣为线索，记录当代人的表达方式与生活态度。">
+<meta name="keywords" content="51羞,轻社交,自我表达,年轻态文化,情绪共鸣">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51羞_年轻态社交文化观察_轻社交与自我表达">
+<meta property="og:description" content="51羞品牌官方网站，以轻社交、自我表达与情绪共鸣为线索，记录当代人的表达方式与生活态度。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4f46e5;
+  --brand-2:#7c3aed;
+  --brand-soft:#eef0ff;
+  --accent:#f472b6;
+  --ink:#1f2333;
+  --ink-2:#4a5068;
+  --line:#e3e6f0;
+  --bg:#f8f9fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 30px rgba(79,70,229,.08);
+  --shadow-hover:0 16px 44px rgba(79,70,229,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.24rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(124,58,237,.35);
+}
+nav.main{display:flex;align-items:center;gap:.25rem}
+nav.main a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.62rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-size:.94rem;font-weight:600;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  box-shadow:0 8px 20px rgba(79,70,229,.28);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(79,70,229,.4)}
+.btn:focus-visible{outline:3px solid #c7c4ff;outline-offset:2px}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.15rem;color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(244,114,182,.28),transparent 60%),
+    radial-gradient(760px 380px at 4% 8%,rgba(79,70,229,.30),transparent 62%),
+    linear-gradient(160deg,#171a2e 0%,#262a4b 52%,#2f2450 100%);
+  color:#fff;
+  padding:5.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.35rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#e9e7ff;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(244,114,182,.22)}
+.hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.5rem);
+  line-height:1.18;margin:1.1rem 0 1rem;letter-spacing:.5px;font-weight:800;
+  background:linear-gradient(120deg,#fff 20%,#d9d6ff 60%,#ffd3ea 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:#cfd0e6;font-size:1.06rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.9rem}
+.hero-actions .btn.ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.32)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.7rem;font-weight:800;color:#fff}
+.hero-stats span{font-size:.85rem;color:#b8bad6;letter-spacing:.5px}
+.hero-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:24px;padding:1.1rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+  backdrop-filter:blur(10px);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/11;object-fit:cover}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.85rem .35rem .25rem;font-size:.86rem;color:#d6d6ec}
+.hero-card .cap b{color:#fff;font-weight:600}
+
+/* section base */
+section{padding:4.4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h2{font-size:clamp(1.5rem,2.7vw,2.1rem);line-height:1.3;letter-spacing:.3px;margin-bottom:.7rem}
+h3{font-size:1.14rem;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2);font-size:1rem}
+.muted{color:var(--ink-2)}
+
+/* about / pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem 1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cdc9f7}
+.pillar .ico{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#fde7f1);font-size:1.35rem;margin-bottom:1rem;
+}
+.pillar p{color:var(--ink-2);font-size:.95rem}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:2rem}
+.chip{
+  padding:.48rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(79,70,229,.3)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem}
+.search-box input{border:none;outline:none;font-size:.92rem;width:11rem;color:var(--ink);background:transparent;font-family:inherit}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;cursor:pointer;font-size:.86rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card figure{overflow:hidden;position:relative}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.85rem;top:.85rem;background:rgba(31,35,51,.78);color:#fff;
+  font-size:.74rem;letter-spacing:.5px;padding:.22rem .65rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body .meta{font-size:.8rem;color:#8a90a8;margin-bottom:.45rem;letter-spacing:.4px}
+.card-body h3{font-size:1.05rem;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-top:.5rem;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.like{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.like:hover{border-color:var(--accent);color:#db2777}
+.like.on{background:#fde7f1;border-color:#f9a8d4;color:#be185d}
+.save{
+  border:none;background:transparent;font-size:1.1rem;cursor:pointer;color:#b3b8cc;transition:transform .18s,color .18s;
+}
+.save:hover{transform:scale(1.12);color:var(--brand)}
+.save.on{color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* quote strip */
+.strip{
+  background:linear-gradient(120deg,#221f3d,#31284f 55%,#3d2350);color:#e9e7ff;
+  border-radius:26px;padding:2.6rem 2.4rem;display:grid;grid-template-columns:auto 1fr auto;
+  gap:1.8rem;align-items:center;box-shadow:0 20px 50px rgba(38,34,70,.28);
+}
+.strip .qmark{font-size:3rem;line-height:1;color:var(--accent);font-weight:800}
+.strip blockquote{font-size:1.08rem;line-height:1.8}
+.strip .by{font-size:.86rem;color:#b7b4d6;margin-top:.6rem}
+
+/* timeline / insight */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.6rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-1.6rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(79,70,229,.12)}
+.tl-item .yr{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:1px}
+.tl-item h3{margin:.15rem 0 .3rem}
+.tl-item p{font-size:.94rem;color:var(--ink-2)}
+
+/* data cards */
+.data-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.data{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.data:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.data b{display:block;font-size:1.9rem;font-weight:800;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.data span{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:56rem;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(79,70,229,.05)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arw{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .arw{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#eef0ff,#fdeaf4 70%,#e9e7ff);
+  border:1px solid #dcd9f8;border-radius:26px;padding:2.8rem 2.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{margin-bottom:.5rem}
+.subscribe p{color:var(--ink-2);font-size:.96rem}
+.sub-form{display:flex;gap:.6rem;background:#fff;padding:.5rem;border-radius:999px;box-shadow:var(--shadow)}
+.sub-form input{flex:1;border:none;outline:none;padding:.55rem .9rem;font-size:.94rem;font-family:inherit;background:transparent;min-width:0}
+.sub-form button{border:none;border-radius:999px;padding:.6rem 1.3rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:600;cursor:pointer;white-space:nowrap}
+.sub-msg{font-size:.86rem;color:var(--brand);margin-top:.7rem;min-height:1.3rem}
+
+/* footer */
+footer.site{background:#191c2e;color:#b7bad0;padding:3.4rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.95rem;letter-spacing:.5px}
+footer.site li{margin-bottom:.55rem;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-brand p{font-size:.9rem;color:#8f93ad;max-width:22rem;margin-top:.8rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.4rem;padding-top:1.3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f93ad}
+.foot-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.foot-actions button{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#d7d9e8;
+  border-radius:999px;padding:.4rem .9rem;font-size:.82rem;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.foot-actions button:hover{background:rgba(255,255,255,.16);color:#fff}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(31,35,51,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 14px 34px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,22,38,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:180;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:22px;max-width:520px;width:100%;padding:2rem 1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);transform:translateY(14px);transition:transform .25s;
+  position:relative;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.2rem;margin-bottom:.6rem}
+.modal p{font-size:.94rem;color:var(--ink-2);margin-bottom:1.2rem}
+.modal .close{position:absolute;right:1rem;top:.8rem;border:none;background:none;font-size:1.4rem;cursor:pointer;color:#9aa0b6;line-height:1}
+.modal .close:hover{color:var(--ink)}
+.modal .btn{width:100%}
+
+/* top button */
+#top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.15rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(79,70,229,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:120;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-card{max-width:520px}
+  .pillars,.cards{grid-template-columns:repeat(2,1fr)}
+  .data-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr;gap:1rem;text-align:left}
+  .strip .qmark{display:none}
+}
+@media (max-width:768px){
+  section{padding:3.2rem 0}
+  .hero{padding:3.6rem 0 3.4rem}
+  nav.main{
+    position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.7rem 1rem 1.1rem;gap:.2rem;
+    display:none;box-shadow:0 18px 34px rgba(31,35,51,.12);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .8rem}
+  .menu-toggle{display:block}
+  .header-cta{display:none}
+  .pillars,.cards,.data-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.4rem}
+  .hero-stats b{font-size:1.4rem}
+  .strip{padding:1.8rem 1.4rem;border-radius:20px}
+  .subscribe{padding:1.9rem 1.4rem;border-radius:20px}
+  .sub-form{flex-direction:column;border-radius:16px}
+  .sub-form input{padding:.7rem .9rem}
+  .sub-form button{border-radius:12px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .foot-bottom{flex-direction:column}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{gap:.45rem}
+  .chip{padding:.42rem .85rem;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top-anchor" class="logo" aria-label="51羞 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51羞</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌主张</a>
+      <a href="#observations">观察专栏</a>
+      <a href="#insight">文化解析</a>
+      <a href="#voices">真实声音</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <a href="#subscribe" class="btn header-cta">订阅观察信</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>年轻态社交文化观察</span>
+        <h1 id="h1-title">51羞</h1>
+        <p class="lead">51羞是一个专注年轻态社交文化的内容品牌。我们以轻社交、自我表达与情绪共鸣为线索，记录当代人在真实关系里的分寸感，也观察那些被忽略的表达瞬间。</p>
+        <div class="hero-actions">
+          <a href="#observations" class="btn">进入观察专栏</a>
+          <a href="#about" class="btn ghost">了解品牌主张</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>期主题观察</span></div>
+          <div><b>38</b><span>位受访讲述者</span></div>
+          <div><b>4.9</b><span>读者推荐指数</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="51羞年轻观察者围坐交流轻社交话题的现场" loading="lazy" width="900" height="620">
+        <div class="cap"><b>轻社交现场 · 城市对话</b><span>Vol.126</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌主张</span>
+        <h2 id="about-title">51羞相信，表达不必紧绷</h2>
+        <p>羞怯不是缺点，而是一种更谨慎的靠近方式。51羞把目光放在人与人的缓冲带上：一次迟疑的问候、一段含蓄的回应、一场没有排练的对话，都是值得被认真记录的社交样本。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">🫧</div>
+          <h3>轻社交的分寸</h3>
+          <p>51羞研究日常互动里的距离感：什么时候该主动，什么时候适合留白。我们把抽象的社交经验拆成可感知的场景，让每一次靠近都更松弛一些。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>自我表达的方法</h3>
+          <p>从一句开场白到一次认真回应，51羞整理年轻人在表达中的真实困惑。不鼓励完美人设，只主张把话说清楚、把感受放稳。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>情绪共鸣的质地</h3>
+          <p>共鸣并不等于相同。51羞关注情绪如何在对话里流动，也关注被理解的瞬间如何改变一个人对关系的基本判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBSERVATIONS -->
+  <section id="observations" aria-labelledby="obs-title" style="background:linear-gradient(180deg,#f8f9fd,#f3f4fc)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观察专栏</span>
+        <h2 id="obs-title">51羞主题观察精选</h2>
+        <p>每一期围绕一个社交切片展开，用具体场景替代空泛结论。你可以用标签快速筛选，也可以搜关键词找到关心的那一段。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="专栏筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="轻社交">轻社交</button>
+        <button class="chip" data-cat="表达">表达</button>
+        <button class="chip" data-cat="关系">关系</button>
+        <button class="chip" data-cat="城市">城市</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">搜索观察专栏</label>
+          <input id="searchInput" type="search" placeholder="搜索主题，如 开场白">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <!-- QUOTE STRIP -->
+  <section aria-label="品牌语录">
+    <div class="wrap">
+      <div class="strip">
+        <div class="qmark" aria-hidden="true">“</div>
+        <div>
+          <blockquote>51羞记录的不是社交技巧，而是人愿意为一段关系多走半步的那点勇气。</blockquote>
+          <div class="by">—— 51羞编辑部 · 主题观察手记</div>
+        </div>
+        <a href="#subscribe" class="btn ghost" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32)">订阅更新</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">文化解析</span>
+        <h2 id="insight-title">51羞如何理解当下的社交气候</h2>
+        <p>从线上寒暄到线下对话，从群体观察到个体感受，我们尝试给出一份不焦虑的社交观察底稿。</p>
+      </div>
+
+      <div class="data-grid" style="margin-bottom:2.6rem">
+        <div class="data"><b>72%</b><span>受访者更愿意先文字试探再开口</span></div>
+        <div class="data"><b>1.6×</b><span>一次被理解的回应能延长对话意愿</span></div>
+        <div class="data"><b>58%</b><span>认为沉默也是有效的社交表达</span></div>
+        <div class="data"><b>3.2年</b><span>51羞持续记录年轻态表达变化</span></div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="yr">观察起点</div>
+          <h3>从“会不会打扰”开始</h3>
+          <p>51羞最早的一批记录来自朋友的日常困扰：想联系一个人，又担心时机不对。我们把这类心理活动整理成场景笔记，逐渐形成轻社交观察的第一条线索。</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">方法沉淀</div>
+          <h3>把感受翻译成分寸</h3>
+          <p>表达不是越多越好。51羞提出“分寸三问”：这句话是必要的吗、此刻是合适的吗、对方能接住吗。三问并非标准答案，而是一种更温和的自检方式。</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">当前阶段</div>
+          <h3>情绪共鸣成为新的连接点</h3>
+          <p>相比兴趣标签，越来越多年轻人更看重一次对话里的被理解感。51羞持续记录这种变化，也提醒读者：共鸣需要耐心，而不是效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title" style="background:linear-gradient(180deg,#f3f4fc,#f8f9fd)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">真实声音</span>
+        <h2 id="voices-title">来自51羞读者的讲述</h2>
+        <p>他们不一定擅长社交，但都在认真练习表达。以下讲述经整理后收录于51羞的观察档案。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>“我先练习把话说完”</h3>
+          <p>“以前发消息删了又写。看了51羞的观察后我试着一次说完，发现对方比我以为的更有耐心。”—— 读者 阿棠，26岁，编辑</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">☕</div>
+          <h3>“见面比聊天更能确认关系”</h3>
+          <p>“我们聊了三个月，还是靠一次线下见面才真正熟悉。51羞说的缓冲带，我算是体会到了。”—— 读者 林青，29岁，产品运营</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">🌤️</div>
+          <h3>“允许自己偶尔退场”</h3>
+          <p>“不是我变冷了，是我了解了精力有限。学会留白之后，反而更愿意主动邀约。”—— 读者 晚舟，24岁，插画师</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于51羞，你可能想了解</h2>
+        <p>点击问题展开详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51羞主要记录什么内容？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>51羞以轻社交、自我表达与情绪共鸣为核心，记录当代人在真实关系里的分寸与选择，内容形式包括主题观察、场景笔记、读者讲述与年度回顾。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些观察数据来自哪里？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>数据来自51羞每期主题的读者问卷、受访者深度讲述与编辑部场景记录，经过匿名化与交叉验证后整理，用于呈现趋势而非下定论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与51羞的讲述计划？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的讲述入口提交自己的社交观察片段，编辑会在五个工作日内回复是否适合收录。我们尊重匿名需求，也可以在发布前确认全文。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">订阅观察信会收到什么？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每两周一封，包含当期主题观察摘要、读者讲述精选与一份可实践的社交小练习，不推送无关营销内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">观察信</span>
+          <h2 id="sub-title">每两周，和51羞一起读一段关系</h2>
+          <p>留下邮箱即可订阅。我们只寄出与轻社交和自我表达相关的内容，你随时可以退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="emailInput" class="sr-only">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="请输入你的邮箱" autocomplete="email">
+            <button type="submit">订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#fff;font-size:1.15rem">
+          <span class="logo-mark" aria-hidden="true">51</span><span>51羞</span>
+        </div>
+        <p>51羞是一个关注年轻态社交文化的观察品牌，用具体场景记录表达、距离与共鸣，主张更松弛也更诚实的人际靠近方式。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#observations">观察专栏</a></li>
+          <li><a href="#insight">文化解析</a></li>
+          <li><a href="#voices">真实声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题标签</h4>
+        <ul>
+          <li><a href="#observations">轻社交</a></li>
+          <li><a href="#observations">自我表达</a></li>
+          <li><a href="#observations">情绪共鸣</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>与51羞互动</h4>
+        <ul>
+          <li><a href="#subscribe">订阅观察信</a></li>
+          <li><a href="#voices">讲述你的片段</a></li>
+          <li><a href="#top-anchor">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51羞 · 年轻态社交文化观察品牌</span>
+      <div class="foot-actions">
+        <button type="button" id="copyBtn">复制本页链接</button>
+        <button type="button" id="shareBtn">分享给朋友</button>
+        <button type="button" id="reportBtn">内容反馈</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你的反馈。51羞会认真阅读每一条建议，用于改进观察内容与阅读体验。</p>
+    <button class="btn" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"51羞",
+  "description":"51羞是一个专注年轻态社交文化观察的内容品牌，以轻社交、自我表达与情绪共鸣为线索。",
+  "url":"https://www.51xiu.example",
+  "slogan":"表达不必紧绷",
+  "sameAs":["https://www.51xiu.example/about"],
+  "foundingDate":"2023"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- data ---- */
+  var posts = [
+    {cat:"轻社交",tag:"开场白",date:"2026-11-28",read:"6 分钟",title:"第一句话之后，关系才开始",desc:"51羞观察了 40 段初次对话，发现真正决定走向的不是开场有多巧，而是第二句有没有接住对方的情绪。"},
+    {cat:"表达",tag:"自我表达",date:"2026-11-21",read:"7 分钟",title:"把“随便”换成“我更喜欢”",desc:"一次微小的措辞替换，能让对话从敷衍转向具体。51羞整理了三组常见表达的前后对照。"},
+    {cat:"关系",tag:"分寸",date:"2026-11-14",read:"5 分钟",title:"沉默不是冷场，而是缓冲带",desc:"在快节奏问答之外，留白本身携带信息。我们用三个场景说明沉默如何被误读，又如何被正确理解。"},
+    {cat:"城市",tag:"线下",date:"2026-11-06",read:"8 分钟",title:"从屏幕走到街角的三十步",desc:"线上熟悉、线下生疏是普遍现象。51羞记录了一场城市散步见面，观察身体距离如何影响对话节奏。"},
+    {cat:"轻社交",tag:"邀约",date:"2026-10-30",read:"6 分钟",title:"邀约被拒绝，不等于关系被否定",desc:"当一次邀请没有成行，很多人会立刻自我怀疑。51羞建议把邀约与评价分开，给关系留出余地。"},
+    {cat:"表达",tag:"倾听",date:"2026-10-23",read:"5 分钟",title:"先回应感受，再回应事情",desc:"倾听不是等待发言。我们把一次争执还原成对话记录，标出情绪被忽略的三个节点。"},
+    {cat:"关系",tag:"边界",date:"2026-10-16",read:"7 分钟",title:"关系里的边界，可以温柔地说",desc:"拒绝并不需要锋利。51羞提供一种三层表达结构：确认、说明、给出替代，让边界更易被接受。"},
+    {cat:"城市",tag:"公共空间",date:"2026-10-09",read:"6 分钟",title:"咖啡馆里的陌生人社交",desc:"共享空间让陌生对话成为可能。我们观察了三种自然发生的搭话方式，以及它们被接受的比例。"},
+    {cat:"轻社交",tag:"日常",date:"2026-10-02",read:"4 分钟",title:"一句“今天怎么样”，也值得认真回答",desc:"日常寒暄常被省略成客套。51羞尝试认真回答这句话，观察它带来的关系变化。"}
+  ];
+
+  var grid = document.getElementById("cardGrid");
+  var currentCat = "all";
+  var keyword = "";
+
+  function heartSVG(){
+    return '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.3-9.1C1.3 8.2 3.3 5 6.6 5c2 0 3.3 1 4.2 2.2C11.7 6 13 5 15 5c3.3 0 5.3 3.2 3.9 6.9C19.5 16.3 12 21 12 21z"/></svg>';
+  }
+
+  function render(){
+    var list = posts.filter(function(p){
+      var okCat = currentCat === "all" || p.cat === currentCat;
+      var text = (p.title + p.desc + p.tag + p.cat).toLowerCase();
+      var okKey = !keyword || text.indexOf(keyword.toLowerCase()) > -1;
+      return okCat && okKey;
+    });
+
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到匹配的观察内容。<br>试试“轻社交”“表达”或“开场白”。</div>';
+      return;
+    }
+
+    grid.innerHTML = list.map(function(p, i){
+      var likes = 12 + ((i * 7 + p.title.length) % 60);
+      return '' +
+        '<article class="card">' +
+          '<figure>' +
+            '<img src="https://images.unsplash.com/' + pickImg(i) + '?auto=format&fit=crop&w=800&q=65" alt="51羞观察专栏：' + esc(p.title) + ' 的场景配图" loading="lazy" width="800" height="500">' +
+            '<span class="tag">' + esc(p.cat) + '</span>' +
+          '</figure>' +
+          '<div class="card-body">' +
+            '<div class="meta">' + p.date + ' · ' + p.read + '</div>' +
+            '<h3>' + esc(p.title) + '</h3>' +
+            '<p>' + esc(p.desc) + '</p>' +
+            '<div class="card-foot">' +
+              '<button class="like" type="button" data-like="' + likes + '" aria-pressed="false">' + heartSVG() + '<span class="like-num">' + likes + '</span></button>' +
+              '<button class="save" type="button" aria-pressed="false" aria-label="收藏这篇文章">☆</button>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+    }).join("");
+  }
+
+  var imgPool = [
+    "photo-1521737604893-d14cc237f11d",
+    "photo-1511632765486-a01980e01a18",
+    "photo-1529156069898-49953e39b3ac",
+    "photo-1517245386807-bb43f82c33c4",
+    "photo-1493612276216-ee3925520721",
+    "photo-1531482615713-2afd69097998",
+    "photo-1517486808906-6ca8b3f04846",
+    "photo-1543269865-cbf427effbad",
+    "photo-1506869640319-fe1a24fd76dc"
+  ];
+  function pickImg(i){ return imgPool[i % imgPool.length]; }
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];
+    });
+  }
+
+  /* ---- interactions ---- */
+  function toast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove("show"); }, 2100);
+  }
+
+  // filter chips
+  document.querySelectorAll(".chip").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll(".chip").forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      currentCat = btn.dataset.cat;
+      render();
+    });
+  });
+
+  // search
+  var input = document.getElementById("searchInput");
+  function doSearch(){
+    keyword = input.value.trim();
+    render();
+    if(keyword) toast('已筛选包含“' + keyword + '”的观察内容');
+  }
+  document.getElementById("searchBtn").addEventListener("click", doSearch);
+  input.addEventListener("input", function(){ keyword = input.value.trim(); render(); });
+  input.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); doSearch(); } });
+
+  // like / save (delegation)
+  grid.addEventListener("click", function(e){
+    var likeBtn = e.target.closest(".like");
+    if(likeBtn){
+      var num = likeBtn.querySelector(".like-num");
+      var base = parseInt(likeBtn.dataset.like, 10);
+      var on = likeBtn.classList.toggle("on");
+      likeBtn.setAttribute("aria-pressed", on ? "true" : "false");
+      num.textContent = on ? base + 1 : base;
+      toast(on ? "已点赞，51羞感谢你的共鸣" : "已取消点赞");
+      return;
+    }
+    var saveBtn = e.target.closest(".save");
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle("on");
+      saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      saveBtn.textContent = saved ? "★" : "☆";
+      saveBtn.setAttribute("aria-label", saved ? "取消收藏这篇文章" : "收藏这篇文章");
+      toast(saved ? "已收藏到你的阅读清单" : "已取消收藏");
+    }
+  });
+
+  // mobile nav
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("mainNav");
+  toggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "×" : "☰";
+  });
+  nav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded","false");
+      toggle.textContent = "☰";
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var ans = item.querySelector(".faq-a");
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+      ans.style.maxHeight = open ? ans.scrollHeight + "px" : "0px";
+    });
+  });
+
+  // subscribe
+  document.getElementById("subForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("emailInput").value.trim();
+    var msg = document.getElementById("subMsg");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.style.color = "#be185d";
+      msg.textContent = "请输入有效的邮箱地址，例如 name@example.com";
+      return;
+    }
+    msg.style.color = "var(--brand)";
+    msg.textContent = "订阅成功！下一期 51羞观察信将发送至 " + email;
+    document.getElementById("emailInput").value = "";
+  });
+
+  // modal
+  var mask = document.getElementById("modalMask");
+  function openModal(title, text){
+    document.getElementById("modalTitle").textContent = title;
+    document.getElementById("modalText").textContent = text;
+    mask.classList.add("show");
+  }
+  function closeModal(){ mask.classList.remove("show"); }
+  document.getElementById("modalClose").addEventListener("click", closeModal);
+  document.getElementById("modalOk").addEventListener("click", closeModal);
+  mask.addEventListener("click", function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
+
+  document.getElementById("reportBtn").addEventListener("click", function(){
+    openModal("内容反馈", "感谢你愿意告诉51羞哪里可以更好。请记录下具体段落与你的建议，编辑会在下一期观察手记中统一回应。");
+  });
+
+  // copy link
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast("链接已复制，可以分享给朋友"); },
+        function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); toast("链接已复制，可以分享给朋友"); }
+    catch(err){ toast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+
+  // share
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({
+        title: "51羞 · 年轻态社交文化观察",
+        text: "表达不必紧绷，51羞记录轻社交与自我表达的真实片段。",
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      openModal("分享 51羞", "你可以复制本页链接，发送给正在练习表达的朋友。51羞感谢每一次安静的传递。");
+    }
+  });
+
+  // back to top
+  var topBtn = document.getElementById("top");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 520){ topBtn.classList.add("show"); }
+    else { topBtn.classList.remove("show"); }
+  }, {passive:true});
+  topBtn.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+</body>
+                </html>
